@@ -1,2 +1,42 @@
-# problem definition
-Design a semi automatic food catering bot im buffet system it should be portable , user friendly,must serve multiple but required items,cost efficient,long lasting. 
+# Need statement
+Annapurna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
+### Questions
+**Que's**|**Ans**|**objective/function/constraints**
+-----|-----|-------------
+1.Should the machine be automatic or manual?||
+2.Whether it should e portable or static?||
+3.Which type of food it should serve?||
+4.What should be the size of the bot?||
+5.Should the machine be user friendly?||
+6.what are the extra features are you expecting?||
+7.How much machine can cost?||
+8.Whether it should indicate after serving?||
+9.Should it serve according to individual interest?||
+10.What should be the maximum weight?||
+11.What type of materials should be used?||
+12.How many bots do you need?||
+13.How much food it should store at a time?||
+
+### objectives
+* light weighted
+* semi automatic
+* long lasting
+* user friendly
+* portable
+
+### constraints
+* dimensions
+* made up of non toxic material
+* should work for 3hrs continuously
+* budget is less than 2000
+
+### functions
+* sense the plate
+* dispense the required food
+* indicating the user
+* detect the level of food in the container
+
+
+
+
+ 
