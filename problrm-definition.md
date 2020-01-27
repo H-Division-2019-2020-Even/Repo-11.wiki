@@ -16,7 +16,12 @@ Annapurna catering services wants an automatic food catering bot for a wedding f
 12.How many bots do you need?|1|constraint|
 13.How much food it should store at a time?|depends on the food|constraint|
 
-
+**observation from surveys**|**requirements**|
+----------------------------|-----------------
+1.weight of the machine|it should be portable and easy to  carry.
+2.cost|machine should be built with minimum cost.
+3.food to be served| Thali items( salt, chutney powder, fryums, small samosa). 
+4.materials to be used| non toxic and light weight.
 
 ### objectives
 * light weighted
