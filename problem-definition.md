@@ -26,29 +26,35 @@
 4.materials to be used| non toxic and light weight.
 
 ## 1.3 identifying clients objectives
-* light weighted
-* semi automatic
-* long lasting
-* user friendly
-* portable
+**SI.No.**|objectives
+----------|--------
+1.| light weighted
+2.|semi automatic
+3.| long lasting
+4.| user friendly
+5.| portable
 
 ### problem definition version 1.1 :-
  design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable. 
 
 ## 1.4 identifying constraints
-* dimensions 1.5 cubic feet.
-* made up of non toxic material
-* should work for 3hrs continuously
-* budget is less than 2000
+**SI.No**| constraints
+-------|-----------
+1.| dimensions 1.5 cubic feet.
+2.|made up of non toxic material
+3.|should work for 3hrs continuously
+4.|budget is less than 2000
 
 ### problem definition version 1.2 :-
 design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable and 
 dimensions less than 1.5 cubic feet and should cost less than Rs.2500. It should be made up of non toxic material and should work for 3hrs continuously.
 ## 1.5 establish functions
-* sense the plate
-* dispense the required food
-* indicating the user
-* detect the level of food in the container
+**SI.No**|**functions**
+-----|---------
+1.| sense the plate
+2.|dispense the required food
+3.|indicating the user
+4.|detect the level of food in the container
 
 ### problem definition version 1.3 :-
 Design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable and 
