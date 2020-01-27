@@ -9,6 +9,8 @@ If it is buffet system we can make a simple static bot with the help of motors a
  * [auto restaurent](https://www.youtube.com/watch?v=czNS_QOE5rY&t=3s)
 *  [train system](https://www.youtube.com/watch?v=LOod4MuIGdc&t=29s)
 * [auto restaurant 2.0](https://www.youtube.com/watch?v=FFCPKmLAZb4)
+## our understanding from the sources of information
+
 
 
 
