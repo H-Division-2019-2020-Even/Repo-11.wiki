@@ -52,7 +52,7 @@ dimensions less than 1.5 cubic feet and should cost less than Rs.2500. It should
 
 ### problem definition version 1.3 :-
 Design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable and 
-dimensions less than 1.5 cubic feet and should cost less than Rs.2500. It should be made up of non toxic material and should work for 3hrs continuously.
+dimensions less than 1.5 cubic feet and should cost less than Rs.2500. It should be made up of non toxic material and should work for 3hrs continuously.It should sense the plate and dispense the required food and should indicate the user about process completion and detect the level of food in the container. 
 
 
 
