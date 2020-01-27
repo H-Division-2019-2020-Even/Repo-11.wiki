@@ -35,18 +35,24 @@
 ### problem definition version 1.1 :-
  design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable. 
 
-### constraints
-* dimensions
+## 1.4 identifying constraints
+* dimensions 1.5 cubic feet.
 * made up of non toxic material
 * should work for 3hrs continuously
 * budget is less than 2000
 
-### functions
+### problem definition version 1.2 :-
+design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable and 
+dimensions less than 1.5 cubic feet and should cost less than Rs.2500. It should be made up of non toxic material and should work for 3hrs continuously.
+## 1.5 establish functions
 * sense the plate
 * dispense the required food
 * indicating the user
 * detect the level of food in the container
 
+### problem definition version 1.3 :-
+Design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable and 
+dimensions less than 1.5 cubic feet and should cost less than Rs.2500. It should be made up of non toxic material and should work for 3hrs continuously.
 
 
 
