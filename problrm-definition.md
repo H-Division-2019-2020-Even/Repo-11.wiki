@@ -9,13 +9,12 @@ Annapurna catering services wants an automatic food catering bot for a wedding f
 4.What should be the size of the bot?|less than 1.5 cubicfeet|
 5.Should the machine be user friendly?|yes,it should be|
 6.what are the extra features are you expecting?|it must have a indicator to signal process completion|
-7.How much machine can cost?||
-8.Whether it should indicate after serving?||
-9.Should it serve according to individual interest?||
-10.What should be the maximum weight?||
-11.What type of materials should be used?||
-12.How many bots do you need?||
-13.How much food it should store at a time?||
+7.How much machine can cost?|rs 2500|
+9.Should it serve according to individual interest?|yes|
+10.What should be the maximum weight?|5to6 kg|
+11.What type of materials should be used?|non-toxic,light weight and durable|
+12.How many bots do you need?|1|
+13.How much food it should store at a time?|depends on the food|
 
 ### objectives
 * light weighted
