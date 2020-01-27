@@ -31,6 +31,7 @@
 * long lasting
 * user friendly
 * portable
+problem definition version 1.1 :- design semi automatic food catering bot(thali) which is user friendly,long lasting, light weighted and portable. 
 
 ### constraints
 * dimensions
