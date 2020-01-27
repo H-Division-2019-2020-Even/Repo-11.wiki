@@ -16,6 +16,8 @@ Annapurna catering services wants an automatic food catering bot for a wedding f
 12.How many bots do you need?|1|constraint|
 13.How much food it should store at a time?|depends on the food|constraint|
 
+
+
 ### objectives
 * light weighted
 * semi automatic
