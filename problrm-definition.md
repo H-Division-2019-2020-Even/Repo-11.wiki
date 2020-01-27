@@ -8,7 +8,7 @@ Annapurna catering services wants an automatic food catering bot for a wedding f
 3.Which type of food it should serve?|dry foods(thali items)|objective|
 4.What should be the size of the bot?|less than 1.5 cubicfeet|constraint|
 5.Should the machine be user friendly?|yes,it should be|objective|
-6.what are the extra features are you expecting?|it must have a indicator to signal process completion|
+6.what are the extra features are you expecting?|it must have a indicator to signal process completion|function|
 7.How much machine can cost?|rs 2500|constraint|
 9.Should it serve according to individual interest?|yes|objective|
 10.What should be the maximum weight?|5to6 kg|constraint|
