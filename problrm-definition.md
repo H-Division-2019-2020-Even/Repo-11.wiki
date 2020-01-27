@@ -1,6 +1,7 @@
-# Need statement
-Annapurna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
-### Questions
+# problem definition
+##  Need statement
+ Annapurna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
+### 1.1 Questions
 **Que's**|**Ans**|**objective/function/constraints**
 -----|-----|-------------
 1.Should the machine be automatic or manual?|yes,it must be semiautomatic|objective|
@@ -16,6 +17,7 @@ Annapurna catering services wants an automatic food catering bot for a wedding f
 12.How many bots do you need?|1|constraint|
 13.How much food it should store at a time?|depends on the food|constraint|
 
+## 1.2 Basic survey and requirements
 **observation from surveys**|**requirements**|
 ----------------------------|-----------------
 1.weight of the machine|it should be portable and easy to  carry.
@@ -23,7 +25,7 @@ Annapurna catering services wants an automatic food catering bot for a wedding f
 3.food to be served| Thali items( salt, chutney powder, fryums, small samosa). 
 4.materials to be used| non toxic and light weight.
 
-### objectives
+## 1.3 identifying clients objectives
 * light weighted
 * semi automatic
 * long lasting
