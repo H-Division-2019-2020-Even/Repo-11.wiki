@@ -2,7 +2,7 @@
 ## catering bot
 ### problem statement
 
-If it is buffet system we can make a simple static bot with the help of motors and sensors and containers. If it is not buffet system then to make catering bot we could use the technology like machine learning and artificial intelligence which is quite complicated. For this whole restaurant should be built by some mechanism which helps the bots to serve easily.  fully automated restaurant or we can also use conveyor belt or train like system and some touch screen display systems to order the food. zero human interaction restaurant.
+we are making a static robot which helps in serving food in buffet system in parties or marriages. we must try and make it as portable as possible so the it can be bought from one place to another. the 
 ### some images
 *  ![coffe serving bot](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiwlfDP55TnAhWXfH0KHcOzC4kQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.verdictfoodservice.com%2Finsight%2Ffast-food-robots%2F&psig=AOvVaw0B3ovtPPByT6wnq35Xl4HO&ust=1579700092511824)
 *  ![food serving bot](https://www.google.com/search?q=food+serving+robots&rlz=1C1CHWL_enIN875IN875&sxsrf=ACYBGNRSmXH124ShnC9blq9b4wcMrWopcw:1579613910550&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjK5ZSw6JTnAhUiyDgGHTgMDXIQ_AUoAXoECAwQAw&biw=1280&bih=578#imgrc=ZLMGVaqqSxyCUM:)
