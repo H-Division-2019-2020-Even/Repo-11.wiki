@@ -10,9 +10,8 @@ we are making a static robot which helps in serving food in a buffet system in p
 *[News//selftake](https://images.app.goo.gl/MAp7CypFVB7G1Zi5A)
 ### video links
 [panipuri vending machine](https://www.youtube.com/watch?v=3ZCr-fy0IQU)
- * [auto restaurent](https://www.youtube.com/watch?v=czNS_QOE5rY&t=3s)
-*  [train system](https://www.youtube.com/watch?v=LOod4MuIGdc&t=29s)
-* [auto restaurant 2.0](https://www.youtube.com/watch?v=FFCPKmLAZb4)
+the main innovative thing in the above vending machine is that it ha got a provision to select the spice level in it ...
+[pizza vending machine](https://www.youtube.com/watch?v=ZqOP4xsxcmI)this is a very good sxample for completely autonomous vending machine .... how it safely collects the pizza and places it in different places for different procedure is quite impressive...
 
 * [catering robot IUE MCE-102   
    term project]
