@@ -2,7 +2,7 @@
 ## catering bot
 ### problem statement
 
-we are making a static robot which helps in serving food in buffet system in parties or marriages. we must try and make it as portable as possible so the it can be bought from one place to another. the 
+we are making a static robot which helps in serving food in a buffet system in parties or marriages. the machine should reduce the work of laborers as much as possible and serve the food conveniently and effectively .  we must try and make it as portable as possible so that it can be placed at different places for different occasion easily (in favor of caterers convenience ).making the machine cost-efficient  and no use of non-toxic materials in the project is one of added points to be kept in mind.
 ### some images
 
 
